@@ -1,0 +1,39 @@
+# config.yaml
+# Define your samples here.
+# This list MUST include ALL samples (S1 through S12)
+
+
+# Sample lists for each assembly type
+long_read_samples:
+  - S1
+short_read_samples:
+  - S1
+  - S2
+  - S3
+  - S4
+  - S5
+  - S6
+  - S7
+  - S8
+  - S9
+  - S10
+  - S11
+  - S12
+hybrid_samples:
+  - S1
+  - S12
+
+
+# Specify the base paths for your real data files.
+input_reads:
+  short_interleaved: /storage/biology/projects/miller-lowry/beitner/data/{sample}_interleaved.fastq.gz
+  long_bam: /storage/biology/projects/miller-lowry/beitner/data/S1_merged_output.bam
+
+# Set the number of threads for your jobs on the HPC.
+threads: 16
+
+# This will be the main directory for all your output files.
+output_dir: 'assembly_outputs'
+
+# Path to the QC tools Singularity container
+QC_CONTAINER: 'containers/qc_tools_miniconda.sif'
